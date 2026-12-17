@@ -1,0 +1,18 @@
+# Windows file details for the exe (Properties > Details).
+# For a new release, update both version tuples and both version strings.
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(1, 1, 0, 0), prodvers=(1, 1, 0, 0)),
+  kids=[
+    StringFileInfo([StringTable('040904B0', [
+      StringStruct('CompanyName', 'KDL'),
+      StringStruct('FileDescription', 'KDL HEIC-2-JPG Converter'),
+      StringStruct('FileVersion', '1.1.0'),
+      StringStruct('InternalName', 'KDL HEIC-2-JPG Converter'),
+      StringStruct('OriginalFilename', 'KDL HEIC-2-JPG Converter.exe'),
+      StringStruct('ProductName', 'KDL HEIC-2-JPG Converter'),
+      StringStruct('ProductVersion', '1.1.0'),
+      StringStruct('LegalCopyright', '© 2026 KDL'),
+    ])]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])]),
+  ]
+)

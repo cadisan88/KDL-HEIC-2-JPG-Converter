@@ -1,6 +1,6 @@
 ; Inno Setup script for KDL HEIC-2-JPG Converter. Built by build_installer.bat.
 #define AppName "KDL HEIC-2-JPG Converter"
-#define AppVersion "1.1.0"
+#define AppVersion "1.0.0"
 #define AppExe "KDL HEIC-2-JPG Converter.exe"
 #define CtxName "Convert to JPG with KDL"
 

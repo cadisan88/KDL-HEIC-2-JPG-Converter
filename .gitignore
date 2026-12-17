@@ -1,0 +1,31 @@
+# Build output (PyInstaller and Inno Setup). Rebuild with build.bat / build_installer.bat.
+build/
+dist/
+# PyInstaller writes this from the flags in build.bat, so it is not a source file.
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Test photos and converted output
+*.heic
+*.HEIC
+*.heif
+*.HEIF
+*.jpg
+*.JPG
+*.jpeg
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
